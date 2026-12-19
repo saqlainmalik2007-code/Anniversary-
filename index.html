@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Anniversary My Jaan</title>
+<style>
+body{margin:0;background:#ffdde1;text-align:center;font-family:Arial;overflow-x:hidden}
+h1{color:#d81b60;font-size:38px;margin-top:30px}
+h2{color:#880e4f}
+img{width:85%;max-width:350px;border-radius:20px;border:5px solid white;box-shadow:0 0 20px pink}
+button{background:#d81b60;color:white;border:none;padding:15px 30px;font-size:20px;border-radius:30px;margin:15px}
+.heart{position:fixed;top:-20px;font-size:28px;animation:fall 3s linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+<h1>Happy Anniversary<br>My Jaan ❤️</h1>
+<img src="pic1.jpg" onerror="this.style.display='none'">
+<h2>Allah Blessed Me With You,<br>And I Will Keep Choosing You Every Day</h2>
+<p>One Year Down, Forever To Go 💍</p>
+<button onclick="show()">Click Me ❤️</button>
+<p id="msg" style="font-size:24px;color:#d81b60;font-weight:bold"></p>
+<script>
+function show(){document.getElementById('msg').innerHTML="I Love You Forever My Jaan ❤️";}
+for(let i=0;i<30;i++){let s=document.createElement('div');s.className='heart';s.innerHTML='❤️';s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*3+'s';document.body.appendChild(s);}
+</script>
+</body>
+</html>
